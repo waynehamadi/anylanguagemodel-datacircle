@@ -34,4 +34,4 @@ jobs:
         env:
           DATACIRCLE_LIVE: "1"
       - name: Build for iOS
-        run: xcodebuild build -scheme DatacircleAnyLanguageModel -destination 'generic/platform=iOS Simulator' -quiet
+        run: xcodebuild build -scheme DatacircleAnyLanguageModel -destination 'generic/platform=iOS Simulator' -skipMacroValidation -quiet
